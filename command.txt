@@ -1,0 +1,8 @@
+./llama-server \
+  -m "$HOME/AI/models/qwen3-vl/Qwen3VL-8B-Instruct-Q4_K_M.gguf" \
+  --mmproj "$HOME/AI/models/qwen3-vl/mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf" \
+  --host 127.0.0.1 \
+  --port 8080 \
+  --ctx-size 8192 \
+  --alias qwen3-vl-8b \
+  -ngl 99
